@@ -1,0 +1,10 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+This project is licensed under the GNU General Public License v2.0 (GPL-2.0).
+Linux eBPF programs that link with GPL-only kernel symbols require a GPL-compatible license.
+
+Full license text is available at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html
+
+SPDX-License-Identifier: GPL-2.0-only
